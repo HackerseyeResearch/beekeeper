@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beekeeper"
+version = "0.1.0"
+description = "Partial recovery of files encrypted by Wasp ransomware, by HackersEye DFIR"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "HackersEye DFIR" }]
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest", "cryptography", "pymupdf"]
+
+[project.scripts]
+beekeeper = "beekeeper.wasp_salvage:main"
+
+[project.urls]
+Homepage = "https://hackerseye.com/"
+
+[tool.setuptools]
+packages = ["beekeeper"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
