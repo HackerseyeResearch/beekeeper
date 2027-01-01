@@ -6,6 +6,8 @@ Beekeeper is a free tool for partial recovery of files encrypted by the Wasp ran
 
 Beekeeper needs no key and no contact with the attacker. It does not decrypt files, and the encrypted blocks stay encrypted.
 
+Read the full research, detection rules and indicators in [Dissecting the Wasp](https://hackerseye.com/blog/dissecting-the-wasp/) by HackersEye.
+
 ## Before you start
 
 - Check your backups first. A backup is always better than partial recovery.
